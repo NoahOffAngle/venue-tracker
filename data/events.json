@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T08:53:28Z",
+  "generated_at": "2026-11-29T21:23:05Z",
   "lists": [
     "Local",
     "Off Angle"
@@ -84,7 +84,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-36/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-34/"
     },
     {
       "id": "silo-dallas-2026-11-29-deorro",
@@ -2113,6 +2113,19 @@
       "genre": "EDM",
       "genre_source": "venue",
       "url": "https://wl.eventim.us/event/LEVEL-UP-DALLAS/706784?afflky=SILO"
+    },
+    {
+      "id": "the-midway-2027-03-20-ydg",
+      "venue": "The Midway",
+      "list": "Off Angle",
+      "group": "San Francisco",
+      "date": "2027-03-20",
+      "time": "9:00 PM",
+      "artist": "Ydg",
+      "support": "",
+      "genre": "EDM",
+      "genre_source": "venue leaning",
+      "url": "https://dothebay.com/events/2027/3/20/ydg-tickets"
     },
     {
       "id": "red-rocks-2027-03-24-porter-robinson-b2b-ninajirachi",
