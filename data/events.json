@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T09:59:14Z",
+  "generated_at": "2026-12-01T03:59:33Z",
   "lists": [
     "Local",
     "Off Angle"
@@ -73,19 +73,6 @@
     }
   ],
   "events": [
-    {
-      "id": "red-rocks-2026-11-30-christmas-in-color",
-      "venue": "Red Rocks",
-      "list": "Off Angle",
-      "group": "Out of State",
-      "date": "2026-11-30",
-      "time": "5:30 PM",
-      "artist": "Christmas in Color",
-      "support": "",
-      "genre": "Live Music",
-      "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-36/"
-    },
     {
       "id": "red-rocks-2026-12-01-christmas-in-color",
       "venue": "Red Rocks",
@@ -1127,6 +1114,19 @@
       "url": "https://www.redrocksonline.com/events/christmas-in-color-2-32/"
     },
     {
+      "id": "silo-dallas-2027-01-02-meduza",
+      "venue": "Silo Dallas",
+      "list": "Local",
+      "group": "",
+      "date": "2027-01-02",
+      "time": "9:00 PM",
+      "artist": "Meduza",
+      "support": "",
+      "genre": "EDM",
+      "genre_source": "venue",
+      "url": "https://silodallas.com/events/meduza-67025194295"
+    },
+    {
       "id": "silo-dallas-2027-01-07-perry-wayne",
       "venue": "Silo Dallas",
       "list": "Local",
@@ -1517,6 +1517,19 @@
       "url": "https://www.theregencyballroom.com/events/detail?event_id=1705151"
     },
     {
+      "id": "kingdom-2027-01-30-yamagucci",
+      "venue": "Kingdom",
+      "list": "Local",
+      "group": "",
+      "date": "2027-01-30",
+      "time": "10:00 PM",
+      "artist": "Yamagucci",
+      "support": "",
+      "genre": "EDM",
+      "genre_source": "venue leaning",
+      "url": "https://kingdomnightclub.com/event/yamagucci/kingdom-nightclub/austin-texas/"
+    },
+    {
       "id": "silo-dallas-2027-01-30-jstjr",
       "venue": "Silo Dallas",
       "list": "Local",
@@ -1699,6 +1712,19 @@
       "url": "https://billgrahamcivic.com/events/sf-vs-miami"
     },
     {
+      "id": "silo-dallas-2027-02-11-star-monster",
+      "venue": "Silo Dallas",
+      "list": "Local",
+      "group": "",
+      "date": "2027-02-11",
+      "time": "8:00 PM",
+      "artist": "Star Monster",
+      "support": "",
+      "genre": "EDM",
+      "genre_source": "venue",
+      "url": "https://silodallas.com/events/star-monster-65061858958"
+    },
+    {
       "id": "silo-dallas-2027-02-12-layz",
       "venue": "Silo Dallas",
       "list": "Local",
@@ -1801,6 +1827,19 @@
       "genre": "EDM",
       "genre_source": "venue",
       "url": "https://wl.eventim.us/event/Max-Styler-DALLAS/711102?afflky=SILO"
+    },
+    {
+      "id": "kingdom-2027-02-20-fatima-hajji",
+      "venue": "Kingdom",
+      "list": "Local",
+      "group": "",
+      "date": "2027-02-20",
+      "time": "10:00 PM",
+      "artist": "Fatima Hajji",
+      "support": "",
+      "genre": "EDM",
+      "genre_source": "venue leaning",
+      "url": "https://kingdomnightclub.com/event/fatima-hajji/kingdom-nightclub/austin-texas/"
     },
     {
       "id": "silo-dallas-2027-02-20-james-hype",
@@ -1957,6 +1996,19 @@
       "genre": "Live Music",
       "genre_source": "default",
       "url": "https://billgrahamcivic.com/events/2hollis-270306"
+    },
+    {
+      "id": "the-regency-ballroom-2027-03-06-mary-droppinz",
+      "venue": "The Regency Ballroom",
+      "list": "Off Angle",
+      "group": "San Francisco",
+      "date": "2027-03-06",
+      "time": "8:00 PM",
+      "artist": "Mary Droppinz",
+      "support": "",
+      "genre": "Live Music",
+      "genre_source": "default",
+      "url": "https://www.theregencyballroom.com/events/detail?event_id=1722466"
     },
     {
       "id": "the-midway-2027-03-06-chelsea-cutler-is-this-the-end-tour",
@@ -2893,6 +2945,19 @@
       "genre": "Live Music",
       "genre_source": "musicbrainz",
       "url": "https://www.redrocksonline.com/events/death-cab-for-cutie-1669435/"
+    },
+    {
+      "id": "red-rocks-2027-07-24-cross-canadian-ragweed",
+      "venue": "Red Rocks",
+      "list": "Off Angle",
+      "group": "Out of State",
+      "date": "2027-07-24",
+      "time": "7:30 PM",
+      "artist": "Cross Canadian Ragweed",
+      "support": "Reckless Kelly, Micky and the Motorcars",
+      "genre": "Live Music",
+      "genre_source": "musicbrainz",
+      "url": "https://www.redrocksonline.com/events/cross-canadian-ragweed-1721121/"
     },
     {
       "id": "red-rocks-2027-07-28-killer-queen",
