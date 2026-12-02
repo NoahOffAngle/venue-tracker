@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T03:59:33Z",
+  "generated_at": "2026-12-02T04:42:37Z",
   "lists": [
     "Local",
     "Off Angle"
@@ -74,19 +74,6 @@
   ],
   "events": [
     {
-      "id": "red-rocks-2026-12-01-christmas-in-color",
-      "venue": "Red Rocks",
-      "list": "Off Angle",
-      "group": "Out of State",
-      "date": "2026-12-01",
-      "time": "5:30 PM",
-      "artist": "Christmas in Color",
-      "support": "",
-      "genre": "Live Music",
-      "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-1/"
-    },
-    {
       "id": "red-rocks-2026-12-02-christmas-in-color",
       "venue": "Red Rocks",
       "list": "Off Angle",
@@ -97,7 +84,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-2/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-1/"
     },
     {
       "id": "bill-graham-civic-2026-12-02-the-neighbourhood",
@@ -123,7 +110,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-3/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-2/"
     },
     {
       "id": "the-regency-ballroom-2026-12-03-roa",
@@ -175,7 +162,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-4/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-3/"
     },
     {
       "id": "silo-dallas-2026-12-04-rl-grime",
@@ -240,7 +227,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-5/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-4/"
     },
     {
       "id": "bill-graham-civic-2026-12-05-its-murph",
@@ -250,7 +237,7 @@
       "date": "2026-12-05",
       "time": "8:00 PM",
       "artist": "it’s murph",
-      "support": "Tobiahs, Close Friends Only",
+      "support": "Mindchatter (DJ Set), Close Friends Only",
       "genre": "EDM",
       "genre_source": "keyword",
       "url": "https://billgrahamcivic.com/events/its-murph-261205"
@@ -279,20 +266,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-6/"
-    },
-    {
-      "id": "silo-dallas-2026-12-06-awen-hybrid",
-      "venue": "Silo Dallas",
-      "list": "Local",
-      "group": "",
-      "date": "2026-12-06",
-      "time": "7:00 PM",
-      "artist": "AWEN Hybrid",
-      "support": "",
-      "genre": "EDM",
-      "genre_source": "venue",
-      "url": "https://wl.eventim.us/event/AWEN-Hybrid-DALLAS/703198?afflky=DiscoPresents-Ductwork"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-5/"
     },
     {
       "id": "the-regency-ballroom-2026-12-06-ripe",
@@ -318,7 +292,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-7/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-6/"
     },
     {
       "id": "red-rocks-2026-12-08-christmas-in-color",
@@ -331,7 +305,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-8/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-7/"
     },
     {
       "id": "red-rocks-2026-12-09-christmas-in-color",
@@ -344,7 +318,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-9/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-8/"
     },
     {
       "id": "kingdom-2026-12-10-d-dan",
@@ -370,7 +344,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-10/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-9/"
     },
     {
       "id": "silo-dallas-2026-12-10-goldie",
@@ -409,7 +383,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-11/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-10/"
     },
     {
       "id": "silo-dallas-2026-12-11-wooli",
@@ -500,7 +474,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-12/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-11/"
     },
     {
       "id": "silo-dallas-2026-12-12-omnom",
@@ -526,7 +500,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-13/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-12/"
     },
     {
       "id": "silo-dallas-2026-12-13-sam-wolfe",
@@ -552,7 +526,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-14/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-13/"
     },
     {
       "id": "red-rocks-2026-12-15-christmas-in-color",
@@ -565,7 +539,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-15/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-14/"
     },
     {
       "id": "the-midway-2026-12-16-kim-petras-de-tour",
@@ -591,7 +565,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-16/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-15/"
     },
     {
       "id": "red-rocks-2026-12-17-christmas-in-color",
@@ -604,7 +578,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-17/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-16/"
     },
     {
       "id": "bill-graham-civic-2026-12-17-victoria-monet",
@@ -669,7 +643,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-18/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-17/"
     },
     {
       "id": "silo-dallas-2026-12-18-flosstradamus-b2b-4b",
@@ -721,7 +695,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-19/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-18/"
     },
     {
       "id": "the-regency-ballroom-2026-12-19-takuya-nakamura",
@@ -760,7 +734,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-20/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-19/"
     },
     {
       "id": "silo-dallas-2026-12-20-supertask-x-mr-bill",
@@ -786,7 +760,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-21/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-20/"
     },
     {
       "id": "red-rocks-2026-12-22-christmas-in-color",
@@ -799,7 +773,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-22/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-21/"
     },
     {
       "id": "red-rocks-2026-12-23-christmas-in-color",
@@ -812,7 +786,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-23/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-22/"
     },
     {
       "id": "red-rocks-2026-12-24-christmas-in-color",
@@ -825,7 +799,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-24/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-23/"
     },
     {
       "id": "red-rocks-2026-12-26-christmas-in-color",
@@ -838,7 +812,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-25/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-24/"
     },
     {
       "id": "silo-dallas-2026-12-26-bresh",
@@ -864,7 +838,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-26/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-25/"
     },
     {
       "id": "silo-dallas-2026-12-27-sofi-tukker",
@@ -903,7 +877,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-27/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-26/"
     },
     {
       "id": "silo-dallas-2026-12-28-horsegiirl",
@@ -929,7 +903,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-28/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-27/"
     },
     {
       "id": "silo-dallas-2026-12-29-gryffin",
@@ -955,7 +929,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-29/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-28/"
     },
     {
       "id": "bill-graham-civic-2026-12-30-illenium",
@@ -1007,7 +981,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-30/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-29/"
     },
     {
       "id": "bill-graham-civic-2026-12-31-illenium",
@@ -1072,7 +1046,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-31/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-30/"
     },
     {
       "id": "bill-graham-civic-2027-01-01-illenium",
@@ -1111,7 +1085,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-32/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-31/"
     },
     {
       "id": "silo-dallas-2027-01-02-meduza",
@@ -1124,7 +1098,7 @@
       "support": "",
       "genre": "EDM",
       "genre_source": "venue",
-      "url": "https://silodallas.com/events/meduza-67025194295"
+      "url": "https://wl.eventim.us/event/MEDUZA-dj-set-DALLAS/712628?afflky=SILO"
     },
     {
       "id": "silo-dallas-2027-01-07-perry-wayne",
@@ -1517,19 +1491,6 @@
       "url": "https://www.theregencyballroom.com/events/detail?event_id=1705151"
     },
     {
-      "id": "kingdom-2027-01-30-yamagucci",
-      "venue": "Kingdom",
-      "list": "Local",
-      "group": "",
-      "date": "2027-01-30",
-      "time": "10:00 PM",
-      "artist": "Yamagucci",
-      "support": "",
-      "genre": "EDM",
-      "genre_source": "venue leaning",
-      "url": "https://kingdomnightclub.com/event/yamagucci/kingdom-nightclub/austin-texas/"
-    },
-    {
       "id": "silo-dallas-2027-01-30-jstjr",
       "venue": "Silo Dallas",
       "list": "Local",
@@ -1608,13 +1569,13 @@
       "url": "https://dothebay.com/events/2027/2/5/toxic-winter-2027-tickets"
     },
     {
-      "id": "the-regency-ballroom-2027-02-05-devault",
+      "id": "the-regency-ballroom-2027-02-05-devault-moved-to-great-northern",
       "venue": "The Regency Ballroom",
       "list": "Off Angle",
       "group": "San Francisco",
       "date": "2027-02-05",
       "time": "10:00 PM",
-      "artist": "Devault",
+      "artist": "Devault *MOVED TO GREAT NORTHERN*",
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
@@ -2284,6 +2245,19 @@
       "url": "https://www.redrocksonline.com/events/hol-1657003/"
     },
     {
+      "id": "the-regency-ballroom-2027-04-08-the-starting-line",
+      "venue": "The Regency Ballroom",
+      "list": "Off Angle",
+      "group": "San Francisco",
+      "date": "2027-04-08",
+      "time": "7:00 PM",
+      "artist": "The Starting Line",
+      "support": "Cartel, Weatherbox",
+      "genre": "Live Music",
+      "genre_source": "default",
+      "url": "https://www.theregencyballroom.com/events/detail?event_id=1723555"
+    },
+    {
       "id": "kingdom-2027-04-09-dubfire20",
       "venue": "Kingdom",
       "list": "Local",
@@ -2347,6 +2321,19 @@
       "genre": "EDM",
       "genre_source": "venue",
       "url": "https://wl.eventim.us/event/HOL-DALLAS/712185?afflky=SILO"
+    },
+    {
+      "id": "red-rocks-2027-04-14-barry-cant-swim",
+      "venue": "Red Rocks",
+      "list": "Off Angle",
+      "group": "Out of State",
+      "date": "2027-04-14",
+      "time": "6:30 PM",
+      "artist": "Barry Can’t Swim",
+      "support": "Silva Bumpa, Avalanches (DJ Set), HAAi",
+      "genre": "EDM",
+      "genre_source": "keyword",
+      "url": "https://www.redrocksonline.com/events/barry-can-t-swim-1700595/"
     },
     {
       "id": "silo-dallas-2027-04-15-cyclops",
@@ -2555,6 +2542,19 @@
       "genre": "Live Music",
       "genre_source": "default",
       "url": "https://www.redrocksonline.com/events/cloonee-1640232/"
+    },
+    {
+      "id": "silo-dallas-2027-05-01-paul-van-dyk-aly-fila",
+      "venue": "Silo Dallas",
+      "list": "Local",
+      "group": "",
+      "date": "2027-05-01",
+      "time": "9:00 PM",
+      "artist": "Paul Van Dyk + Aly & Fila",
+      "support": "",
+      "genre": "EDM",
+      "genre_source": "venue",
+      "url": "https://silodallas.com/events/paul-van-dyk-aly-fila-67339420769"
     },
     {
       "id": "red-rocks-2027-05-07-tove-lo",
@@ -2817,6 +2817,19 @@
       "url": "https://www.redrocksonline.com/events/a-perfect-circle-1622799/"
     },
     {
+      "id": "red-rocks-2027-06-03-hermanos-gutierrez",
+      "venue": "Red Rocks",
+      "list": "Off Angle",
+      "group": "Out of State",
+      "date": "2027-06-03",
+      "time": "6:00 PM",
+      "artist": "Hermanos Gutiérrez",
+      "support": "The Colorado Symphony",
+      "genre": "Live Music",
+      "genre_source": "default",
+      "url": "https://www.redrocksonline.com/events/hermanos-gutierrez-1718688/"
+    },
+    {
       "id": "cow-palace-2027-06-04-a-perfect-circle",
       "venue": "Cow Palace",
       "list": "Off Angle",
@@ -2856,6 +2869,19 @@
       "url": "https://www.redrocksonline.com/events/stick-figure-1651189/"
     },
     {
+      "id": "red-rocks-2027-06-08-jackson-browne",
+      "venue": "Red Rocks",
+      "list": "Off Angle",
+      "group": "Out of State",
+      "date": "2027-06-08",
+      "time": "7:30 PM",
+      "artist": "Jackson Browne",
+      "support": "",
+      "genre": "Live Music",
+      "genre_source": "musicbrainz",
+      "url": "https://www.redrocksonline.com/events/jackson-browne-1712974/"
+    },
+    {
       "id": "red-rocks-2027-06-10-brit-floyd",
       "venue": "Red Rocks",
       "list": "Off Angle",
@@ -2893,6 +2919,19 @@
       "genre": "Live Music",
       "genre_source": "musicbrainz",
       "url": "https://www.theregencyballroom.com/events/detail?event_id=1655580"
+    },
+    {
+      "id": "red-rocks-2027-06-13-heilung",
+      "venue": "Red Rocks",
+      "list": "Off Angle",
+      "group": "Out of State",
+      "date": "2027-06-13",
+      "time": "7:00 PM",
+      "artist": "Heilung",
+      "support": "",
+      "genre": "Live Music",
+      "genre_source": "default",
+      "url": "https://www.redrocksonline.com/events/heilung-1722566/"
     },
     {
       "id": "red-rocks-2027-06-20-stephen-wilson-jr-impression-of-a-human-tour",
