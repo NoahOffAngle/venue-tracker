@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T08:20:06Z",
+  "generated_at": "2026-12-04T21:32:01Z",
   "lists": [
     "Local",
     "Off Angle"
@@ -97,7 +97,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-36/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-29/"
     },
     {
       "id": "silo-dallas-2026-12-04-rl-grime",
@@ -1098,7 +1098,7 @@
       "support": "",
       "genre": "EDM",
       "genre_source": "venue",
-      "url": "https://silodallas.com/events/john-digweed-67788244833"
+      "url": "https://wl.eventim.us/event/John-Digweed-DALLAS/713289?afflky=DiscoPresents-Ductwork"
     },
     {
       "id": "bill-graham-civic-2027-01-10-san-francisco-vs-atlanta",
@@ -1216,6 +1216,19 @@
       "genre": "EDM",
       "genre_source": "venue",
       "url": "https://wl.eventim.us/event/Richard-Finger-DALLAS/708979?afflky=DiscoPresents-Ductwork"
+    },
+    {
+      "id": "the-midway-2027-01-17-joyhauser",
+      "venue": "The Midway",
+      "list": "Off Angle",
+      "group": "San Francisco",
+      "date": "2027-01-17",
+      "time": "9:00 PM",
+      "artist": "Joyhauser",
+      "support": "",
+      "genre": "EDM",
+      "genre_source": "musicbrainz",
+      "url": "https://dothebay.com/events/2027/1/17/joyhauser-tickets"
     },
     {
       "id": "silo-dallas-2027-01-21-reaper",
@@ -1634,6 +1647,19 @@
       "url": "https://wl.eventim.us/event/RIORDAN-DALLAS/707176?afflky=SILO"
     },
     {
+      "id": "silo-dallas-2027-02-07-19-26",
+      "venue": "Silo Dallas",
+      "list": "Local",
+      "group": "",
+      "date": "2027-02-07",
+      "time": "6:00 PM",
+      "artist": "19:26",
+      "support": "",
+      "genre": "EDM",
+      "genre_source": "venue",
+      "url": "https://silodallas.com/events/1926-66275419757"
+    },
+    {
       "id": "bill-graham-civic-2027-02-09-san-francisco-vs-miami",
       "venue": "Bill Graham Civic",
       "list": "Off Angle",
@@ -1671,6 +1697,19 @@
       "genre": "EDM",
       "genre_source": "venue",
       "url": "https://wl.eventim.us/event/LAYZ-DALLAS/709076?afflky=SILO"
+    },
+    {
+      "id": "the-midway-2027-02-12-level-up-the-ritual-tour-2027-360-set-888-garage",
+      "venue": "The Midway",
+      "list": "Off Angle",
+      "group": "San Francisco",
+      "date": "2027-02-12",
+      "time": "9:00 PM",
+      "artist": "LEVEL UP - The Ritual Tour 2027 - 360 Set @ 888 Garage",
+      "support": "",
+      "genre": "EDM",
+      "genre_source": "same artist elsewhere",
+      "url": "https://dothebay.com/events/2027/2/12/level-up-the-ritual-tour-2027-360-set-888-garage-tickets"
     },
     {
       "id": "the-midway-2027-02-13-mardi-gras-gumbo-festival-2027",
@@ -1904,7 +1943,7 @@
       "support": "",
       "genre": "EDM",
       "genre_source": "venue",
-      "url": "https://silodallas.com/events/will-sparks-67025132360"
+      "url": "https://wl.eventim.us/event/Will-Sparks-DALLAS/712895?afflky=DiscoPresents-Ductwork"
     },
     {
       "id": "bill-graham-civic-2027-03-02-westlife",
@@ -2050,19 +2089,6 @@
       "url": "https://wl.eventim.us/event/MC4D-DALLAS/710625?afflky=DiscoPresents-Ductwork"
     },
     {
-      "id": "the-midway-2027-03-12-layz-presents-outnumbered",
-      "venue": "The Midway",
-      "list": "Off Angle",
-      "group": "San Francisco",
-      "date": "2027-03-12",
-      "time": "10:00 PM",
-      "artist": "LAYZ Presents: OUTNUMBERED",
-      "support": "",
-      "genre": "EDM",
-      "genre_source": "same artist elsewhere",
-      "url": "https://dothebay.com/events/2027/3/12/layz-presents-outnumbered-tickets"
-    },
-    {
       "id": "silo-dallas-2027-03-12-effin",
       "venue": "Silo Dallas",
       "list": "Local",
@@ -2139,19 +2165,6 @@
       "genre": "EDM",
       "genre_source": "venue",
       "url": "https://wl.eventim.us/event/LEVEL-UP-DALLAS/706784?afflky=SILO"
-    },
-    {
-      "id": "the-midway-2027-03-20-ydg",
-      "venue": "The Midway",
-      "list": "Off Angle",
-      "group": "San Francisco",
-      "date": "2027-03-20",
-      "time": "9:00 PM",
-      "artist": "Ydg",
-      "support": "",
-      "genre": "EDM",
-      "genre_source": "venue leaning",
-      "url": "https://dothebay.com/events/2027/3/20/ydg-tickets"
     },
     {
       "id": "red-rocks-2027-03-24-porter-robinson-b2b-ninajirachi",
@@ -3103,6 +3116,19 @@
       "url": "https://www.redrocksonline.com/events/cross-canadian-ragweed-1721121/"
     },
     {
+      "id": "red-rocks-2027-07-27-all-time-low-presents-so-wrong-its-right-forever",
+      "venue": "Red Rocks",
+      "list": "Off Angle",
+      "group": "Out of State",
+      "date": "2027-07-27",
+      "time": "7:00 PM",
+      "artist": "All Time Low presents So Wrong, It’s Right FOREVER",
+      "support": "",
+      "genre": "Live Music",
+      "genre_source": "musicbrainz",
+      "url": "https://www.redrocksonline.com/events/all-time-low-presents-so-wrong-it-s-right-forever-1719026/"
+    },
+    {
       "id": "red-rocks-2027-07-28-killer-queen",
       "venue": "Red Rocks",
       "list": "Off Angle",
@@ -3166,6 +3192,19 @@
       "genre": "Live Music",
       "genre_source": "musicbrainz",
       "url": "https://www.redrocksonline.com/events/mt-joy-1675489/"
+    },
+    {
+      "id": "red-rocks-2027-08-15-lenny-pearce",
+      "venue": "Red Rocks",
+      "list": "Off Angle",
+      "group": "Out of State",
+      "date": "2027-08-15",
+      "time": "10:30 AM",
+      "artist": "Lenny Pearce",
+      "support": "Special Guests",
+      "genre": "Live Music",
+      "genre_source": "default",
+      "url": "https://www.redrocksonline.com/events/lenny-pearce-1722403/"
     },
     {
       "id": "cow-palace-2027-08-18-kgatlw",
