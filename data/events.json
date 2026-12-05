@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T09:15:23Z",
+  "generated_at": "2026-12-05T21:21:35Z",
   "lists": [
     "Local",
     "Off Angle"
@@ -110,7 +110,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-36/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-28/"
     },
     {
       "id": "bill-graham-civic-2026-12-05-its-murph",
@@ -2035,6 +2035,19 @@
       "genre": "EDM",
       "genre_source": "venue",
       "url": "https://wl.eventim.us/event/MC4D-DALLAS/710625?afflky=DiscoPresents-Ductwork"
+    },
+    {
+      "id": "the-midway-2027-03-12-layz-presents-outnumbered",
+      "venue": "The Midway",
+      "list": "Off Angle",
+      "group": "San Francisco",
+      "date": "2027-03-12",
+      "time": "10:00 PM",
+      "artist": "LAYZ Presents: OUTNUMBERED",
+      "support": "",
+      "genre": "EDM",
+      "genre_source": "same artist elsewhere",
+      "url": "https://dothebay.com/events/2027/3/12/layz-presents-outnumbered-tickets"
     },
     {
       "id": "silo-dallas-2027-03-12-effin",
