@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T08:59:20Z",
+  "generated_at": "2026-12-06T21:23:01Z",
   "lists": [
     "Local",
     "Off Angle"
@@ -84,7 +84,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-36/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-27/"
     },
     {
       "id": "the-regency-ballroom-2026-12-06-ripe",
@@ -2048,6 +2048,19 @@
       "genre": "EDM",
       "genre_source": "venue",
       "url": "https://silodallas.com/events/matroda-67775214769"
+    },
+    {
+      "id": "the-midway-2027-03-19-paul-van-dyk-aly-fila",
+      "venue": "The Midway",
+      "list": "Off Angle",
+      "group": "San Francisco",
+      "date": "2027-03-19",
+      "time": "9:00 PM",
+      "artist": "Paul van Dyk + Aly & Fila",
+      "support": "",
+      "genre": "EDM",
+      "genre_source": "same artist elsewhere",
+      "url": "https://dothebay.com/events/2027/3/19/paul-van-dyk-aly-fila-tickets"
     },
     {
       "id": "silo-dallas-2027-03-20-level-up",
