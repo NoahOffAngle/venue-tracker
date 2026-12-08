@@ -39,6 +39,10 @@
     "genre": "EDM",
     "checked": "2026-11-03"
   },
+  "aerea": {
+    "genre": null,
+    "checked": "2026-12-08"
+  },
   "after hours 10 10": {
     "genre": null,
     "checked": "2026-10-10"
@@ -231,6 +235,10 @@
     "genre": "Live Music",
     "checked": "2026-08-06"
   },
+  "brandon": {
+    "genre": null,
+    "checked": "2026-12-08"
+  },
   "bravo the bagchaser": {
     "genre": null,
     "checked": "2026-08-06"
@@ -378,6 +386,10 @@
   "cross canadian ragweed": {
     "genre": "Live Music",
     "checked": "2026-12-01"
+  },
+  "crowded house": {
+    "genre": "Live Music",
+    "checked": "2026-12-08"
   },
   "culture wars": {
     "genre": null,
@@ -1662,6 +1674,10 @@
   "the wrecks": {
     "genre": "Live Music",
     "checked": "2026-08-06"
+  },
+  "third eye blind": {
+    "genre": "Live Music",
+    "checked": "2026-12-08"
   },
   "till lindemann": {
     "genre": null,
