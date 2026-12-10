@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T12:57:38Z",
+  "generated_at": "2026-12-10T04:19:41Z",
   "lists": [
     "Local",
     "Off Angle"
@@ -73,19 +73,6 @@
     }
   ],
   "events": [
-    {
-      "id": "red-rocks-2026-12-09-christmas-in-color",
-      "venue": "Red Rocks",
-      "list": "Off Angle",
-      "group": "Out of State",
-      "date": "2026-12-09",
-      "time": "5:30 PM",
-      "artist": "Christmas in Color",
-      "support": "",
-      "genre": "Live Music",
-      "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-24/"
-    },
     {
       "id": "kingdom-2026-12-10-d-dan",
       "venue": "Kingdom",
@@ -880,6 +867,19 @@
       "url": "https://wl.eventim.us/event/MEDUZA-dj-set-DALLAS/712628?afflky=SILO"
     },
     {
+      "id": "the-midway-2027-01-03-nora-en-pure",
+      "venue": "The Midway",
+      "list": "Off Angle",
+      "group": "San Francisco",
+      "date": "2027-01-03",
+      "time": "10:00 PM",
+      "artist": "Nora En Pure",
+      "support": "",
+      "genre": "EDM",
+      "genre_source": "same artist elsewhere",
+      "url": "https://dothebay.com/events/2027/1/3/nora-en-pure-tickets"
+    },
+    {
       "id": "silo-dallas-2027-01-07-perry-wayne",
       "venue": "Silo Dallas",
       "list": "Local",
@@ -1618,7 +1618,7 @@
       "support": "",
       "genre": "EDM",
       "genre_source": "venue",
-      "url": "https://silodallas.com/events/what-so-not-66281140577"
+      "url": "https://wl.eventim.us/event/What-So-Not-DALLAS/712896?afflky=DiscoPresents-Ductwork&EVENTPASS=WSNWINTER"
     },
     {
       "id": "the-regency-ballroom-2027-02-15-abbie-gamboa",
@@ -1735,7 +1735,7 @@
       "support": "",
       "genre": "EDM",
       "genre_source": "venue",
-      "url": "https://silodallas.com/events/hamdi-67696696702"
+      "url": "https://wl.eventim.us/event/Hamdi-DALLAS/712969?afflky=SILO&eventpass=DUBSTEPPROPER"
     },
     {
       "id": "the-midway-2027-02-26-daily-bread",
@@ -2037,6 +2037,19 @@
       "url": "https://wl.eventim.us/event/EFFIN-Heartbeats-Tour-DALLAS/708174?afflky=SILO"
     },
     {
+      "id": "kingdom-2027-03-13-this-never-happened",
+      "venue": "Kingdom",
+      "list": "Local",
+      "group": "",
+      "date": "2027-03-13",
+      "time": "10:00 PM",
+      "artist": "This Never Happened",
+      "support": "",
+      "genre": "EDM",
+      "genre_source": "same artist elsewhere",
+      "url": "https://kingdomnightclub.com/event/this-never-happened/kingdom-nightclub/austin-texas/"
+    },
+    {
       "id": "silo-dallas-2027-03-13-mersiv",
       "venue": "Silo Dallas",
       "list": "Local",
@@ -2048,6 +2061,19 @@
       "genre": "EDM",
       "genre_source": "venue",
       "url": "https://wl.eventim.us/event/MERSIV-Nostalgia-Tour-DALLAS/710813?afflky=SILO"
+    },
+    {
+      "id": "silo-dallas-2027-03-14-this-never-happened",
+      "venue": "Silo Dallas",
+      "list": "Local",
+      "group": "",
+      "date": "2027-03-14",
+      "time": "6:00 PM",
+      "artist": "This Never Happened",
+      "support": "",
+      "genre": "EDM",
+      "genre_source": "venue",
+      "url": "https://silodallas.com/events/this-never-happened-68157297832"
     },
     {
       "id": "the-regency-ballroom-2027-03-18-jersey",
@@ -2086,20 +2112,7 @@
       "support": "",
       "genre": "EDM",
       "genre_source": "venue",
-      "url": "https://wl.eventim.us/event/Matroda-DALLAS/712633?afflky=SILO&EVENTPASS=MATRODATX"
-    },
-    {
-      "id": "the-midway-2027-03-19-paul-van-dyk-aly-fila",
-      "venue": "The Midway",
-      "list": "Off Angle",
-      "group": "San Francisco",
-      "date": "2027-03-19",
-      "time": "9:00 PM",
-      "artist": "Paul van Dyk + Aly & Fila",
-      "support": "",
-      "genre": "EDM",
-      "genre_source": "same artist elsewhere",
-      "url": "https://dothebay.com/events/2027/3/19/paul-van-dyk-aly-fila-tickets"
+      "url": "https://wl.eventim.us/event/Matroda-DALLAS/712633?afflky=SILO"
     },
     {
       "id": "silo-dallas-2027-03-20-level-up",
@@ -2453,6 +2466,19 @@
       "url": "https://billgrahamcivic.com/events/carly-rae-jepsen-270421"
     },
     {
+      "id": "silo-dallas-2027-04-22-nurko",
+      "venue": "Silo Dallas",
+      "list": "Local",
+      "group": "",
+      "date": "2027-04-22",
+      "time": "8:00 PM",
+      "artist": "Nurko",
+      "support": "",
+      "genre": "EDM",
+      "genre_source": "venue",
+      "url": "https://silodallas.com/events/nurko-68157173611"
+    },
+    {
       "id": "red-rocks-2027-04-23-bunt",
       "venue": "Red Rocks",
       "list": "Off Angle",
@@ -2490,6 +2516,19 @@
       "genre": "EDM",
       "genre_source": "musicbrainz",
       "url": "https://www.redrocksonline.com/events/carly-rae-jepsen-day-and-night-tour-1636194/"
+    },
+    {
+      "id": "bill-graham-civic-2027-04-26-taemin",
+      "venue": "Bill Graham Civic",
+      "list": "Off Angle",
+      "group": "San Francisco",
+      "date": "2027-04-26",
+      "time": "8:00 PM",
+      "artist": "TAEMIN",
+      "support": "",
+      "genre": "Live Music",
+      "genre_source": "default",
+      "url": "https://billgrahamcivic.com/events/taemin-270426"
     },
     {
       "id": "the-regency-ballroom-2027-04-27-mass-of-the-fermenting-dregs",
@@ -2906,6 +2945,19 @@
       "genre": "Live Music",
       "genre_source": "musicbrainz",
       "url": "https://www.redrocksonline.com/events/a-perfect-circle-1622799/"
+    },
+    {
+      "id": "under-the-k-bridge-2027-05-29-solomun",
+      "venue": "Under the K Bridge",
+      "list": "Off Angle",
+      "group": "Out of State",
+      "date": "2027-05-29",
+      "time": "6:00 PM",
+      "artist": "Solomun",
+      "support": "",
+      "genre": "Live Music",
+      "genre_source": "default",
+      "url": "https://underthekbridge.org/events/detail?event_id=1737154"
     },
     {
       "id": "red-rocks-2027-06-01-nelly-ashanti",

@@ -1527,6 +1527,10 @@
     "genre": "EDM",
     "checked": "2026-08-06"
   },
+  "solomun": {
+    "genre": null,
+    "checked": "2026-12-10"
+  },
   "soulwax": {
     "genre": "EDM",
     "checked": "2026-08-18"
@@ -1598,6 +1602,10 @@
   "syd": {
     "genre": "Live Music",
     "checked": "2026-10-01"
+  },
+  "taemin": {
+    "genre": null,
+    "checked": "2026-12-10"
   },
   "taiki nulight": {
     "genre": "EDM",
