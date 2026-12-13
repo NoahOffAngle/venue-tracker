@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T10:12:12Z",
+  "generated_at": "2026-12-13T05:17:06Z",
   "lists": [
     "Local",
     "Off Angle"
@@ -73,71 +73,6 @@
     }
   ],
   "events": [
-    {
-      "id": "kingdom-2026-12-12-ero808",
-      "venue": "Kingdom",
-      "list": "Local",
-      "group": "",
-      "date": "2026-12-12",
-      "time": "10:00 PM",
-      "artist": "Ero808",
-      "support": "",
-      "genre": "EDM",
-      "genre_source": "venue leaning",
-      "url": "https://kingdomnightclub.com/event/ero808/kingdom-nightclub/austin-texas/"
-    },
-    {
-      "id": "the-midway-2026-12-12-svdden-death",
-      "venue": "The Midway",
-      "list": "Off Angle",
-      "group": "San Francisco",
-      "date": "2026-12-12",
-      "time": "10:00 PM",
-      "artist": "Svdden Death",
-      "support": "",
-      "genre": "EDM",
-      "genre_source": "musicbrainz",
-      "url": "https://dothebay.com/events/2026/12/12/svdden-death-tickets"
-    },
-    {
-      "id": "kingdom-2026-12-12-rave-jesus-rave-revival-fall-tour",
-      "venue": "Kingdom",
-      "list": "Local",
-      "group": "",
-      "date": "2026-12-12",
-      "time": "5:00 PM",
-      "artist": "Rave Jesus – Rave Revival Fall Tour",
-      "support": "",
-      "genre": "EDM",
-      "genre_source": "keyword",
-      "url": "https://kingdomnightclub.com/event/rave-jesus-rave-revival-fall-tour/kingdom-nightclub/austin-texas/"
-    },
-    {
-      "id": "red-rocks-2026-12-12-christmas-in-color",
-      "venue": "Red Rocks",
-      "list": "Off Angle",
-      "group": "Out of State",
-      "date": "2026-12-12",
-      "time": "5:30 PM",
-      "artist": "Christmas in Color",
-      "support": "",
-      "genre": "Live Music",
-      "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-36/"
-    },
-    {
-      "id": "silo-dallas-2026-12-12-omnom",
-      "venue": "Silo Dallas",
-      "list": "Local",
-      "group": "",
-      "date": "2026-12-12",
-      "time": "9:00 PM",
-      "artist": "OMNOM",
-      "support": "",
-      "genre": "EDM",
-      "genre_source": "venue",
-      "url": "https://wl.eventim.us/event/Omnom-DALLAS/704603?afflky=SILO"
-    },
     {
       "id": "red-rocks-2026-12-13-christmas-in-color",
       "venue": "Red Rocks",
@@ -1905,6 +1840,19 @@
       "genre": "EDM",
       "genre_source": "venue",
       "url": "https://wl.eventim.us/event/Matroda-DALLAS/712633?afflky=SILO"
+    },
+    {
+      "id": "the-midway-2027-03-19-paul-van-dyk-aly-fila",
+      "venue": "The Midway",
+      "list": "Off Angle",
+      "group": "San Francisco",
+      "date": "2027-03-19",
+      "time": "9:00 PM",
+      "artist": "Paul van Dyk + Aly & Fila",
+      "support": "",
+      "genre": "EDM",
+      "genre_source": "same artist elsewhere",
+      "url": "https://dothebay.com/events/2027/3/19/paul-van-dyk-aly-fila-tickets"
     },
     {
       "id": "silo-dallas-2027-03-20-level-up",
