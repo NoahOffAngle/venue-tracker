@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T14:43:53Z",
+  "generated_at": "2026-12-16T08:58:10Z",
   "lists": [
     "Local",
     "Off Angle"
@@ -74,19 +74,6 @@
   ],
   "events": [
     {
-      "id": "red-rocks-2026-12-15-christmas-in-color",
-      "venue": "Red Rocks",
-      "list": "Off Angle",
-      "group": "Out of State",
-      "date": "2026-12-15",
-      "time": "5:30 PM",
-      "artist": "Christmas in Color",
-      "support": "",
-      "genre": "Live Music",
-      "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-18/"
-    },
-    {
       "id": "the-midway-2026-12-16-kim-petras-de-tour",
       "venue": "The Midway",
       "list": "Off Angle",
@@ -110,7 +97,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-1/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-36/"
     },
     {
       "id": "red-rocks-2026-12-17-christmas-in-color",
@@ -123,7 +110,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-2/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-1/"
     },
     {
       "id": "bill-graham-civic-2026-12-17-victoria-monet",
@@ -188,7 +175,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-3/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-2/"
     },
     {
       "id": "silo-dallas-2026-12-18-flosstradamus-b2b-4b",
@@ -240,7 +227,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-4/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-3/"
     },
     {
       "id": "the-regency-ballroom-2026-12-19-takuya-nakamura",
@@ -279,7 +266,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-5/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-4/"
     },
     {
       "id": "silo-dallas-2026-12-20-supertask-x-mr-bill",
@@ -305,7 +292,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-6/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-5/"
     },
     {
       "id": "red-rocks-2026-12-22-christmas-in-color",
@@ -318,7 +305,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-7/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-6/"
     },
     {
       "id": "red-rocks-2026-12-23-christmas-in-color",
@@ -331,7 +318,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-8/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-7/"
     },
     {
       "id": "red-rocks-2026-12-24-christmas-in-color",
@@ -344,7 +331,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-9/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-8/"
     },
     {
       "id": "red-rocks-2026-12-26-christmas-in-color",
@@ -357,7 +344,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-10/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-9/"
     },
     {
       "id": "silo-dallas-2026-12-26-bresh",
@@ -383,7 +370,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-11/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-10/"
     },
     {
       "id": "silo-dallas-2026-12-27-sofi-tukker",
@@ -422,7 +409,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-12/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-11/"
     },
     {
       "id": "silo-dallas-2026-12-28-horsegiirl",
@@ -448,7 +435,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-13/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-12/"
     },
     {
       "id": "silo-dallas-2026-12-29-gryffin",
@@ -474,7 +461,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-14/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-13/"
     },
     {
       "id": "bill-graham-civic-2026-12-30-illenium",
@@ -539,7 +526,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-15/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-14/"
     },
     {
       "id": "bill-graham-civic-2026-12-31-illenium",
@@ -604,7 +591,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-16/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-15/"
     },
     {
       "id": "bill-graham-civic-2027-01-01-illenium",
@@ -620,6 +607,19 @@
       "url": "https://billgrahamcivic.com/events/illenium-270101"
     },
     {
+      "id": "the-midway-2027-01-01-re-fresh",
+      "venue": "The Midway",
+      "list": "Off Angle",
+      "group": "San Francisco",
+      "date": "2027-01-01",
+      "time": "8:00 PM",
+      "artist": "RE:FRESH",
+      "support": "Madeon (DJ Set)",
+      "genre": "EDM",
+      "genre_source": "keyword",
+      "url": "https://dothebay.com/events/2027/1/1/re-fresh-with-madeon-dj-set-tickets"
+    },
+    {
       "id": "silo-dallas-2027-01-01-max-dean-b2b-luke-dean",
       "venue": "Silo Dallas",
       "list": "Local",
@@ -633,6 +633,19 @@
       "url": "https://wl.eventim.us/event/Max-Dean-b2b-Luke-Dean-DALLAS/706097?afflky=SILO"
     },
     {
+      "id": "kingdom-2027-01-02-massane",
+      "venue": "Kingdom",
+      "list": "Local",
+      "group": "",
+      "date": "2027-01-02",
+      "time": "10:00 PM",
+      "artist": "Massane",
+      "support": "",
+      "genre": "EDM",
+      "genre_source": "venue leaning",
+      "url": "https://kingdomnightclub.com/event/massane/kingdom-nightclub/austin-texas/"
+    },
+    {
       "id": "red-rocks-2027-01-02-christmas-in-color",
       "venue": "Red Rocks",
       "list": "Off Angle",
@@ -643,7 +656,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-17/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-16/"
     },
     {
       "id": "silo-dallas-2027-01-02-meduza",
@@ -789,6 +802,19 @@
       "url": "https://wl.eventim.us/event/Cosmic-Gate-DALLAS/709995?afflky=SILO"
     },
     {
+      "id": "the-midway-2027-01-15-subculture-vs-kearnage",
+      "venue": "The Midway",
+      "list": "Off Angle",
+      "group": "San Francisco",
+      "date": "2027-01-15",
+      "time": "9:00 PM",
+      "artist": "Subculture vs Kearnage",
+      "support": "",
+      "genre": "EDM",
+      "genre_source": "venue leaning",
+      "url": "https://dothebay.com/events/2027/1/15/subculture-vs-kearnage-tickets"
+    },
+    {
       "id": "kingdom-2027-01-16-doss-cfcf",
       "venue": "Kingdom",
       "list": "Local",
@@ -839,6 +865,19 @@
       "genre": "EDM",
       "genre_source": "venue",
       "url": "https://wl.eventim.us/event/Ghengar-HOUSTON/703376?afflky=DuctworkHouston&eventpass=REBIRTH2026"
+    },
+    {
+      "id": "the-midway-2027-01-16-matroda",
+      "venue": "The Midway",
+      "list": "Off Angle",
+      "group": "San Francisco",
+      "date": "2027-01-16",
+      "time": "9:00 PM",
+      "artist": "Matroda",
+      "support": "",
+      "genre": "EDM",
+      "genre_source": "same artist elsewhere",
+      "url": "https://dothebay.com/events/2027/1/16/matroda-tickets"
     },
     {
       "id": "silo-dallas-2027-01-17-richard-finger",
@@ -969,6 +1008,19 @@
       "genre": "EDM",
       "genre_source": "venue",
       "url": "https://wl.eventim.us/event/TWINSICK-DALLAS/705248?afflky=SILO"
+    },
+    {
+      "id": "the-midway-2027-01-23-hol-presents-ripdubstep-north-america-tour",
+      "venue": "The Midway",
+      "list": "Off Angle",
+      "group": "San Francisco",
+      "date": "2027-01-23",
+      "time": "9:00 PM",
+      "artist": "HOL! PRESENTS: RIPDUBSTEP NORTH AMERICA TOUR",
+      "support": "",
+      "genre": "EDM",
+      "genre_source": "same artist elsewhere",
+      "url": "https://dothebay.com/events/2027/1/23/hol-presents-ripdubstep-north-america-tour-tickets"
     },
     {
       "id": "the-midway-2027-01-23-bolly-la-la-land",
@@ -1556,6 +1608,19 @@
       "url": "https://www.theregencyballroom.com/events/detail?event_id=1608440"
     },
     {
+      "id": "red-rocks-2027-03-04-2027-fly-fishing-film-tour",
+      "venue": "Red Rocks",
+      "list": "Off Angle",
+      "group": "Out of State",
+      "date": "2027-03-04",
+      "time": "7:00 PM",
+      "artist": "2027 Fly Fishing Film Tour",
+      "support": "",
+      "genre": "Live Music",
+      "genre_source": "default",
+      "url": "https://www.redrocksonline.com/events/2027-fly-fishing-film-tour-1739301/"
+    },
+    {
       "id": "silo-dallas-2027-03-04-altego",
       "venue": "Silo Dallas",
       "list": "Local",
@@ -1647,19 +1712,6 @@
       "url": "https://wl.eventim.us/event/LIL-TEXAS-DALLAS/713831?afflky=SILO"
     },
     {
-      "id": "the-midway-2027-03-06-chelsea-cutler-is-this-the-end-tour",
-      "venue": "The Midway",
-      "list": "Off Angle",
-      "group": "San Francisco",
-      "date": "2027-03-06",
-      "time": "9:00 PM",
-      "artist": "Chelsea Cutler - IS THIS THE END? Tour",
-      "support": "",
-      "genre": "EDM",
-      "genre_source": "venue leaning",
-      "url": "https://dothebay.com/events/2027/3/6/chelsea-cutler-is-this-the-end-tour-tickets"
-    },
-    {
       "id": "the-regency-ballroom-2027-03-07-currents",
       "venue": "The Regency Ballroom",
       "list": "Off Angle",
@@ -1723,19 +1775,6 @@
       "genre": "EDM",
       "genre_source": "same artist elsewhere",
       "url": "https://kingdomnightclub.com/event/alt%c3%a9go-2/kingdom-nightclub/austin-texas/"
-    },
-    {
-      "id": "the-midway-2027-03-12-layz-presents-outnumbered",
-      "venue": "The Midway",
-      "list": "Off Angle",
-      "group": "San Francisco",
-      "date": "2027-03-12",
-      "time": "10:00 PM",
-      "artist": "LAYZ Presents: OUTNUMBERED",
-      "support": "",
-      "genre": "EDM",
-      "genre_source": "same artist elsewhere",
-      "url": "https://dothebay.com/events/2027/3/12/layz-presents-outnumbered-tickets"
     },
     {
       "id": "silo-dallas-2027-03-12-effin",
@@ -1816,19 +1855,6 @@
       "url": "https://wl.eventim.us/event/Matroda-DALLAS/712633?afflky=SILO"
     },
     {
-      "id": "the-midway-2027-03-19-paul-van-dyk-aly-fila",
-      "venue": "The Midway",
-      "list": "Off Angle",
-      "group": "San Francisco",
-      "date": "2027-03-19",
-      "time": "9:00 PM",
-      "artist": "Paul van Dyk + Aly & Fila",
-      "support": "",
-      "genre": "EDM",
-      "genre_source": "same artist elsewhere",
-      "url": "https://dothebay.com/events/2027/3/19/paul-van-dyk-aly-fila-tickets"
-    },
-    {
       "id": "silo-dallas-2027-03-20-level-up",
       "venue": "Silo Dallas",
       "list": "Local",
@@ -1840,19 +1866,6 @@
       "genre": "EDM",
       "genre_source": "venue",
       "url": "https://wl.eventim.us/event/LEVEL-UP-DALLAS/706784?afflky=SILO"
-    },
-    {
-      "id": "the-midway-2027-03-20-ydg",
-      "venue": "The Midway",
-      "list": "Off Angle",
-      "group": "San Francisco",
-      "date": "2027-03-20",
-      "time": "9:00 PM",
-      "artist": "Ydg",
-      "support": "",
-      "genre": "EDM",
-      "genre_source": "venue leaning",
-      "url": "https://dothebay.com/events/2027/3/20/ydg-tickets"
     },
     {
       "id": "red-rocks-2027-03-24-porter-robinson-b2b-ninajirachi",
@@ -1931,6 +1944,19 @@
       "genre": "Live Music",
       "genre_source": "default",
       "url": "https://www.theregencyballroom.com/events/detail?event_id=1688805"
+    },
+    {
+      "id": "silo-dallas-2027-04-01-sodown",
+      "venue": "Silo Dallas",
+      "list": "Local",
+      "group": "",
+      "date": "2027-04-01",
+      "time": "8:00 PM",
+      "artist": "SoDown",
+      "support": "",
+      "genre": "EDM",
+      "genre_source": "venue",
+      "url": "https://wl.eventim.us/event/SoDown-DALLAS/714737?afflky=DiscoPresents-Ductwork"
     },
     {
       "id": "red-rocks-2027-04-02-nora-en-pure-presents-purified-red-rocks",
@@ -2232,6 +2258,19 @@
       "url": "https://www.redrocksonline.com/events/carly-rae-jepsen-day-and-night-tour-1636194/"
     },
     {
+      "id": "the-regency-ballroom-2027-04-26-mayday-parade",
+      "venue": "The Regency Ballroom",
+      "list": "Off Angle",
+      "group": "San Francisco",
+      "date": "2027-04-26",
+      "time": "7:00 PM",
+      "artist": "Mayday Parade",
+      "support": "Arm's Length, Taylor Acorn",
+      "genre": "Live Music",
+      "genre_source": "musicbrainz",
+      "url": "https://www.theregencyballroom.com/events/detail?event_id=1737242"
+    },
+    {
       "id": "bill-graham-civic-2027-04-26-taemin",
       "venue": "Bill Graham Civic",
       "list": "Off Angle",
@@ -2336,6 +2375,19 @@
       "url": "https://www.redrocksonline.com/events/cloonee-1640232/"
     },
     {
+      "id": "the-regency-ballroom-2027-05-01-pink-talking-fish-steely-dead",
+      "venue": "The Regency Ballroom",
+      "list": "Off Angle",
+      "group": "San Francisco",
+      "date": "2027-05-01",
+      "time": "8:00 PM",
+      "artist": "PINK TALKING FISH Steely Dead",
+      "support": "",
+      "genre": "Live Music",
+      "genre_source": "default",
+      "url": "https://www.theregencyballroom.com/events/detail?event_id=1738358"
+    },
+    {
       "id": "silo-dallas-2027-05-01-paul-van-dyk-aly-fila",
       "venue": "Silo Dallas",
       "list": "Local",
@@ -2386,6 +2438,32 @@
       "genre": "Live Music",
       "genre_source": "musicbrainz",
       "url": "https://www.theregencyballroom.com/events/detail?event_id=1677271"
+    },
+    {
+      "id": "red-rocks-2027-05-08-wooli",
+      "venue": "Red Rocks",
+      "list": "Off Angle",
+      "group": "Out of State",
+      "date": "2027-05-08",
+      "time": "7:00 PM",
+      "artist": "Wooli",
+      "support": "Special Guest, Capochino, Klo, Shank Aaron",
+      "genre": "EDM",
+      "genre_source": "musicbrainz",
+      "url": "https://www.redrocksonline.com/events/wooli-1744559/"
+    },
+    {
+      "id": "red-rocks-2027-05-09-hudson-westbrook",
+      "venue": "Red Rocks",
+      "list": "Off Angle",
+      "group": "Out of State",
+      "date": "2027-05-09",
+      "time": "7:00 PM",
+      "artist": "Hudson Westbrook",
+      "support": "Twin fin, Six Market Blvd.",
+      "genre": "Live Music",
+      "genre_source": "default",
+      "url": "https://www.redrocksonline.com/events/hudson-westbrook-1737267/"
     },
     {
       "id": "red-rocks-2027-05-10-josiah-queen",
@@ -2661,6 +2739,19 @@
       "url": "https://www.redrocksonline.com/events/a-perfect-circle-1622799/"
     },
     {
+      "id": "red-rocks-2027-05-28-primus-spring-2027",
+      "venue": "Red Rocks",
+      "list": "Off Angle",
+      "group": "Out of State",
+      "date": "2027-05-28",
+      "time": "8:00 PM",
+      "artist": "PRIMUS – Spring 2027",
+      "support": "Amigo The Devil",
+      "genre": "Live Music",
+      "genre_source": "musicbrainz",
+      "url": "https://www.redrocksonline.com/events/primus-1737163/"
+    },
+    {
       "id": "under-the-k-bridge-2027-05-29-solomun",
       "venue": "Under the K Bridge",
       "list": "Off Angle",
@@ -2932,6 +3023,45 @@
       "genre": "Live Music",
       "genre_source": "musicbrainz",
       "url": "https://www.redrocksonline.com/events/death-cab-for-cutie-1669435/"
+    },
+    {
+      "id": "red-rocks-2027-07-15-trampled-by-turtles",
+      "venue": "Red Rocks",
+      "list": "Off Angle",
+      "group": "Out of State",
+      "date": "2027-07-15",
+      "time": "7:30 PM",
+      "artist": "Trampled By Turtles",
+      "support": "Wilderado",
+      "genre": "Live Music",
+      "genre_source": "default",
+      "url": "https://www.redrocksonline.com/events/trampled-by-turtles-1738291/"
+    },
+    {
+      "id": "red-rocks-2027-07-16-the-string-cheese-incident",
+      "venue": "Red Rocks",
+      "list": "Off Angle",
+      "group": "Out of State",
+      "date": "2027-07-16",
+      "time": "7:30 PM",
+      "artist": "The String Cheese Incident",
+      "support": "",
+      "genre": "Live Music",
+      "genre_source": "default",
+      "url": "https://www.redrocksonline.com/events/the-string-cheese-incident-1729159/"
+    },
+    {
+      "id": "red-rocks-2027-07-17-the-string-cheese-incident",
+      "venue": "Red Rocks",
+      "list": "Off Angle",
+      "group": "Out of State",
+      "date": "2027-07-17",
+      "time": "7:30 PM",
+      "artist": "The String Cheese Incident",
+      "support": "",
+      "genre": "Live Music",
+      "genre_source": "default",
+      "url": "https://www.redrocksonline.com/events/the-string-cheese-incident-1729163/"
     },
     {
       "id": "red-rocks-2027-07-21-rainbow-kitten-surprise",
@@ -3207,6 +3337,19 @@
       "url": "https://www.redrocksonline.com/events/get-the-led-out-1644914/"
     },
     {
+      "id": "the-regency-ballroom-2027-09-17-reel-big-fish",
+      "venue": "The Regency Ballroom",
+      "list": "Off Angle",
+      "group": "San Francisco",
+      "date": "2027-09-17",
+      "time": "7:30 PM",
+      "artist": "Reel Big Fish",
+      "support": "",
+      "genre": "Live Music",
+      "genre_source": "musicbrainz",
+      "url": "https://www.theregencyballroom.com/events/detail?event_id=1738307"
+    },
+    {
       "id": "red-rocks-2027-09-20-kings-of-leon",
       "venue": "Red Rocks",
       "list": "Off Angle",
@@ -3218,6 +3361,19 @@
       "genre": "Live Music",
       "genre_source": "musicbrainz",
       "url": "https://www.redrocksonline.com/events/kings-of-leon-1690410/"
+    },
+    {
+      "id": "the-regency-ballroom-2027-09-23-bon-entendeur",
+      "venue": "The Regency Ballroom",
+      "list": "Off Angle",
+      "group": "San Francisco",
+      "date": "2027-09-23",
+      "time": "8:00 PM",
+      "artist": "Bon Entendeur",
+      "support": "",
+      "genre": "Live Music",
+      "genre_source": "default",
+      "url": "https://www.theregencyballroom.com/events/detail?event_id=1738348"
     },
     {
       "id": "red-rocks-2027-10-13-fontaines-d-c",
