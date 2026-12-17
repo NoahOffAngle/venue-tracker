@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T21:51:53Z",
+  "generated_at": "2026-12-17T07:24:57Z",
   "lists": [
     "Local",
     "Off Angle"
@@ -73,32 +73,6 @@
     }
   ],
   "events": [
-    {
-      "id": "the-midway-2026-12-16-kim-petras-de-tour",
-      "venue": "The Midway",
-      "list": "Off Angle",
-      "group": "San Francisco",
-      "date": "2026-12-16",
-      "time": "10:00 PM",
-      "artist": "Kim Petras: De-Tour",
-      "support": "",
-      "genre": "EDM",
-      "genre_source": "musicbrainz",
-      "url": "https://dothebay.com/events/2026/12/16/kim-petras-de-tour-tickets"
-    },
-    {
-      "id": "red-rocks-2026-12-16-christmas-in-color",
-      "venue": "Red Rocks",
-      "list": "Off Angle",
-      "group": "Out of State",
-      "date": "2026-12-16",
-      "time": "5:00 PM",
-      "artist": "Christmas in Color",
-      "support": "",
-      "genre": "Live Music",
-      "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-17/"
-    },
     {
       "id": "red-rocks-2026-12-17-christmas-in-color",
       "venue": "Red Rocks",
@@ -2763,6 +2737,19 @@
       "genre": "Live Music",
       "genre_source": "musicbrainz",
       "url": "https://www.redrocksonline.com/events/a-perfect-circle-1622799/"
+    },
+    {
+      "id": "under-the-k-bridge-2027-05-28-solomun",
+      "venue": "Under the K Bridge",
+      "list": "Off Angle",
+      "group": "Out of State",
+      "date": "2027-05-28",
+      "time": "6:00 PM",
+      "artist": "Solomun",
+      "support": "",
+      "genre": "Live Music",
+      "genre_source": "default",
+      "url": "https://underthekbridge.org/events/detail?event_id=1749285"
     },
     {
       "id": "red-rocks-2027-05-28-primus-spring-2027",
