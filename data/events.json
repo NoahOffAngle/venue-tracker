@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T22:54:24Z",
+  "generated_at": "2026-12-19T06:30:30Z",
   "lists": [
     "Local",
     "Off Angle"
@@ -73,58 +73,6 @@
     }
   ],
   "events": [
-    {
-      "id": "kingdom-2026-12-18-chromeo-dj-set",
-      "venue": "Kingdom",
-      "list": "Local",
-      "group": "",
-      "date": "2026-12-18",
-      "time": "10:00 PM",
-      "artist": "Chromeo (DJ Set)",
-      "support": "",
-      "genre": "EDM",
-      "genre_source": "musicbrainz",
-      "url": "https://kingdomnightclub.com/event/chromeo-dj-set/kingdom-nightclub/austin-texas/"
-    },
-    {
-      "id": "the-midway-2026-12-18-3ballmty",
-      "venue": "The Midway",
-      "list": "Off Angle",
-      "group": "San Francisco",
-      "date": "2026-12-18",
-      "time": "10:00 PM",
-      "artist": "3BallMTY",
-      "support": "",
-      "genre": "EDM",
-      "genre_source": "venue leaning",
-      "url": "https://dothebay.com/events/2026/12/18/3ballmty-tickets"
-    },
-    {
-      "id": "red-rocks-2026-12-18-christmas-in-color",
-      "venue": "Red Rocks",
-      "list": "Off Angle",
-      "group": "Out of State",
-      "date": "2026-12-18",
-      "time": "5:00 PM",
-      "artist": "Christmas in Color",
-      "support": "",
-      "genre": "Live Music",
-      "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-15/"
-    },
-    {
-      "id": "silo-dallas-2026-12-18-flosstradamus-b2b-4b",
-      "venue": "Silo Dallas",
-      "list": "Local",
-      "group": "",
-      "date": "2026-12-18",
-      "time": "9:00 PM",
-      "artist": "Flosstradamus b2b 4B",
-      "support": "",
-      "genre": "EDM",
-      "genre_source": "venue",
-      "url": "https://wl.eventim.us/event/FLOSSTRADAMUS-B2B-4B-DALLAS/687625?afflky=SILO"
-    },
     {
       "id": "kingdom-2026-12-19-monic",
       "venue": "Kingdom",
