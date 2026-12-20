@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T22:20:21Z",
+  "generated_at": "2026-12-20T06:38:32Z",
   "lists": [
     "Local",
     "Off Angle"
@@ -73,71 +73,6 @@
     }
   ],
   "events": [
-    {
-      "id": "kingdom-2026-12-19-monic",
-      "venue": "Kingdom",
-      "list": "Local",
-      "group": "",
-      "date": "2026-12-19",
-      "time": "10:00 PM",
-      "artist": "Monic",
-      "support": "",
-      "genre": "EDM",
-      "genre_source": "venue leaning",
-      "url": "https://kingdomnightclub.com/event/monic/kingdom-nightclub/austin-texas/"
-    },
-    {
-      "id": "the-midway-2026-12-19-hedex",
-      "venue": "The Midway",
-      "list": "Off Angle",
-      "group": "San Francisco",
-      "date": "2026-12-19",
-      "time": "10:00 PM",
-      "artist": "Hedex",
-      "support": "",
-      "genre": "EDM",
-      "genre_source": "venue leaning",
-      "url": "https://dothebay.com/events/2026/12/19/hedex-tickets"
-    },
-    {
-      "id": "red-rocks-2026-12-19-christmas-in-color",
-      "venue": "Red Rocks",
-      "list": "Off Angle",
-      "group": "Out of State",
-      "date": "2026-12-19",
-      "time": "5:00 PM",
-      "artist": "Christmas in Color",
-      "support": "",
-      "genre": "Live Music",
-      "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-14/"
-    },
-    {
-      "id": "the-regency-ballroom-2026-12-19-takuya-nakamura",
-      "venue": "The Regency Ballroom",
-      "list": "Off Angle",
-      "group": "San Francisco",
-      "date": "2026-12-19",
-      "time": "8:00 PM",
-      "artist": "Takuya Nakamura",
-      "support": "RP Boo",
-      "genre": "Live Music",
-      "genre_source": "default",
-      "url": "https://www.theregencyballroom.com/events/detail?event_id=1601808"
-    },
-    {
-      "id": "silo-dallas-2026-12-19-valentino-khan",
-      "venue": "Silo Dallas",
-      "list": "Local",
-      "group": "",
-      "date": "2026-12-19",
-      "time": "9:00 PM",
-      "artist": "Valentino Khan",
-      "support": "",
-      "genre": "EDM",
-      "genre_source": "venue",
-      "url": "https://wl.eventim.us/event/Valentino-Khan-presents-EXTRAMANIA-DALLAS/693688?afflky=SILO"
-    },
     {
       "id": "red-rocks-2026-12-20-christmas-in-color",
       "venue": "Red Rocks",
