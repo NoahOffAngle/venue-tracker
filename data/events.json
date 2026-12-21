@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T22:35:15Z",
+  "generated_at": "2026-12-21T07:24:15Z",
   "lists": [
     "Local",
     "Off Angle"
@@ -73,32 +73,6 @@
     }
   ],
   "events": [
-    {
-      "id": "red-rocks-2026-12-20-christmas-in-color",
-      "venue": "Red Rocks",
-      "list": "Off Angle",
-      "group": "Out of State",
-      "date": "2026-12-20",
-      "time": "5:00 PM",
-      "artist": "Christmas in Color",
-      "support": "",
-      "genre": "Live Music",
-      "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-13/"
-    },
-    {
-      "id": "silo-dallas-2026-12-20-supertask-x-mr-bill",
-      "venue": "Silo Dallas",
-      "list": "Local",
-      "group": "",
-      "date": "2026-12-20",
-      "time": "6:00 PM",
-      "artist": "Supertask x Mr. Bill",
-      "support": "",
-      "genre": "EDM",
-      "genre_source": "venue",
-      "url": "https://wl.eventim.us/event/Supertask-x-Mr-Bill-DALLAS/708411?afflky=DiscoPresents-Ductwork"
-    },
     {
       "id": "red-rocks-2026-12-21-christmas-in-color",
       "venue": "Red Rocks",
