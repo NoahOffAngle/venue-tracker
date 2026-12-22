@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T17:01:11Z",
+  "generated_at": "2026-12-22T01:38:45Z",
   "lists": [
     "Local",
     "Off Angle"
@@ -73,19 +73,6 @@
     }
   ],
   "events": [
-    {
-      "id": "red-rocks-2026-12-21-christmas-in-color",
-      "venue": "Red Rocks",
-      "list": "Off Angle",
-      "group": "Out of State",
-      "date": "2026-12-21",
-      "time": "5:00 PM",
-      "artist": "Christmas in Color",
-      "support": "",
-      "genre": "Live Music",
-      "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-12/"
-    },
     {
       "id": "red-rocks-2026-12-22-christmas-in-color",
       "venue": "Red Rocks",
@@ -1216,6 +1203,19 @@
       "genre": "Live Music",
       "genre_source": "default",
       "url": "https://www.theregencyballroom.com/events/detail?event_id=1722455"
+    },
+    {
+      "id": "silo-dallas-2027-02-18-mish",
+      "venue": "Silo Dallas",
+      "list": "Local",
+      "group": "",
+      "date": "2027-02-18",
+      "time": "8:00 PM",
+      "artist": "Mish",
+      "support": "",
+      "genre": "EDM",
+      "genre_source": "venue",
+      "url": "https://silodallas.com/events/mish-69297865519"
     },
     {
       "id": "the-regency-ballroom-2027-02-18-blue-october",
