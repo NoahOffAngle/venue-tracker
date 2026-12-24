@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T23:46:42Z",
+  "generated_at": "2026-12-24T07:31:37Z",
   "lists": [
     "Local",
     "Off Angle"
@@ -73,19 +73,6 @@
     }
   ],
   "events": [
-    {
-      "id": "red-rocks-2026-12-23-christmas-in-color",
-      "venue": "Red Rocks",
-      "list": "Off Angle",
-      "group": "Out of State",
-      "date": "2026-12-23",
-      "time": "5:00 PM",
-      "artist": "Christmas in Color",
-      "support": "",
-      "genre": "Live Music",
-      "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-10/"
-    },
     {
       "id": "red-rocks-2026-12-24-christmas-in-color",
       "venue": "Red Rocks",
