@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T22:52:49Z",
+  "generated_at": "2026-12-27T07:25:03Z",
   "lists": [
     "Local",
     "Off Angle"
@@ -73,32 +73,6 @@
     }
   ],
   "events": [
-    {
-      "id": "red-rocks-2026-12-26-christmas-in-color",
-      "venue": "Red Rocks",
-      "list": "Off Angle",
-      "group": "Out of State",
-      "date": "2026-12-26",
-      "time": "5:00 PM",
-      "artist": "Christmas in Color",
-      "support": "",
-      "genre": "Live Music",
-      "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-8/"
-    },
-    {
-      "id": "silo-dallas-2026-12-26-bresh",
-      "venue": "Silo Dallas",
-      "list": "Local",
-      "group": "",
-      "date": "2026-12-26",
-      "time": "9:00 PM",
-      "artist": "Bresh",
-      "support": "",
-      "genre": "EDM",
-      "genre_source": "venue",
-      "url": "https://wl.eventim.us/event/BRESH-DALLAS/706940?afflky=SILO"
-    },
     {
       "id": "red-rocks-2026-12-27-christmas-in-color",
       "venue": "Red Rocks",
