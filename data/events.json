@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T22:59:45Z",
+  "generated_at": "2026-12-28T08:21:35Z",
   "lists": [
     "Local",
     "Off Angle"
@@ -74,45 +74,6 @@
   ],
   "events": [
     {
-      "id": "red-rocks-2026-12-27-christmas-in-color",
-      "venue": "Red Rocks",
-      "list": "Off Angle",
-      "group": "Out of State",
-      "date": "2026-12-27",
-      "time": "5:00 PM",
-      "artist": "Christmas in Color",
-      "support": "",
-      "genre": "Live Music",
-      "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-7/"
-    },
-    {
-      "id": "silo-dallas-2026-12-27-sofi-tukker",
-      "venue": "Silo Dallas",
-      "list": "Local",
-      "group": "",
-      "date": "2026-12-27",
-      "time": "9:00 PM",
-      "artist": "SOFI TUKKER",
-      "support": "",
-      "genre": "EDM",
-      "genre_source": "venue",
-      "url": "https://wl.eventim.us/event/SOFI-TUKKER-DALLAS/706919?afflky=SILO"
-    },
-    {
-      "id": "silo-houston-2026-12-27-dombresky",
-      "venue": "Silo Houston",
-      "list": "Local",
-      "group": "",
-      "date": "2026-12-27",
-      "time": "9:00 PM",
-      "artist": "Dombresky",
-      "support": "",
-      "genre": "EDM",
-      "genre_source": "venue",
-      "url": "https://wl.eventim.us/event/LSRCITY-X-by-Gareth-Emery-HOUSTON/697705?afflky=DuctworkHouston&EVENTPASS=LCGAX"
-    },
-    {
       "id": "red-rocks-2026-12-28-christmas-in-color",
       "venue": "Red Rocks",
       "list": "Off Angle",
@@ -123,7 +84,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-1/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-36/"
     },
     {
       "id": "silo-dallas-2026-12-28-horsegiirl",
@@ -149,7 +110,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-2/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-1/"
     },
     {
       "id": "silo-dallas-2026-12-29-gryffin",
@@ -175,7 +136,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-3/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-2/"
     },
     {
       "id": "bill-graham-civic-2026-12-30-illenium",
@@ -240,7 +201,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-4/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-3/"
     },
     {
       "id": "bill-graham-civic-2026-12-31-illenium",
@@ -305,7 +266,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-5/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-4/"
     },
     {
       "id": "bill-graham-civic-2027-01-01-illenium",
@@ -370,7 +331,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-6/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-5/"
     },
     {
       "id": "silo-dallas-2027-01-02-meduza",
