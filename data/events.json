@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T08:34:20Z",
+  "generated_at": "2027-01-01T20:56:41Z",
   "lists": [
     "Local",
     "Off Angle"
@@ -97,7 +97,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-36/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-2/"
     },
     {
       "id": "bill-graham-civic-2027-01-01-illenium",
@@ -1385,6 +1385,19 @@
       "genre": "EDM",
       "genre_source": "venue",
       "url": "https://wl.eventim.us/event/MERSIV-Nostalgia-Tour-DALLAS/710813?afflky=SILO"
+    },
+    {
+      "id": "the-midway-2027-03-13-yellow-claw",
+      "venue": "The Midway",
+      "list": "Off Angle",
+      "group": "San Francisco",
+      "date": "2027-03-13",
+      "time": "9:00 PM",
+      "artist": "Yellow Claw",
+      "support": "",
+      "genre": "EDM",
+      "genre_source": "venue leaning",
+      "url": "https://dothebay.com/events/2027/3/13/yellow-claw-tickets"
     },
     {
       "id": "silo-dallas-2027-03-14-this-never-happened",
@@ -3036,19 +3049,6 @@
       "genre": "Live Music",
       "genre_source": "musicbrainz",
       "url": "https://www.redrocksonline.com/events/lil-peep-live-forever-1723913/"
-    },
-    {
-      "id": "kingdom-2027-12-31-dj-tennis-mano-le-tough-nye",
-      "venue": "Kingdom",
-      "list": "Local",
-      "group": "",
-      "date": "2027-12-31",
-      "time": "10:00 PM",
-      "artist": "DJ Tennis & Mano Le Tough (NYE)",
-      "support": "",
-      "genre": "EDM",
-      "genre_source": "venue leaning",
-      "url": "https://kingdomnightclub.com/event/dj-tennis-mano-le-tough-nye/kingdom-nightclub/austin-texas/"
     }
   ]
 }
