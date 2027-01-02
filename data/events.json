@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T07:53:09Z",
+  "generated_at": "2027-01-02T18:59:53Z",
   "lists": [
     "Local",
     "Off Angle"
@@ -110,7 +110,7 @@
       "support": "",
       "genre": "Live Music",
       "genre_source": "default",
-      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-1/"
+      "url": "https://www.redrocksonline.com/events/christmas-in-color-2-36/"
     },
     {
       "id": "silo-dallas-2027-01-02-meduza",
@@ -1385,6 +1385,19 @@
       "genre": "EDM",
       "genre_source": "venue",
       "url": "https://wl.eventim.us/event/Matroda-DALLAS/712633?afflky=SILO"
+    },
+    {
+      "id": "the-midway-2027-03-19-paul-van-dyk-aly-fila",
+      "venue": "The Midway",
+      "list": "Off Angle",
+      "group": "San Francisco",
+      "date": "2027-03-19",
+      "time": "9:00 PM",
+      "artist": "Paul van Dyk + Aly & Fila",
+      "support": "",
+      "genre": "EDM",
+      "genre_source": "same artist elsewhere",
+      "url": "https://dothebay.com/events/2027/3/19/paul-van-dyk-aly-fila-tickets"
     },
     {
       "id": "silo-dallas-2027-03-20-level-up",
